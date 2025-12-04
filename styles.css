@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+    background: #f9f7f1;
+}
+
+.animal-block {
+    display: inline-block;
+    width: 300px;
+    margin: 20px;
+    padding: 10px;
+    background: #fff;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+}
+
+.animal-block img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+h1, h2, h3 {
+    color: #6b705c;
+}
